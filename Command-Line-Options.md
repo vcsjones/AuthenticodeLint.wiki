@@ -22,7 +22,7 @@ The order which arguments are specified does not matter.
 
 ## Options
 
-### None
+### &lt;none&gt;
 
 If zero command line arguments are specified, the behavior is exactly identical as specifying `-help`.
 
@@ -68,7 +68,7 @@ or
 
 If a value is not specified or the value is a path for a file that does not exist, it is treated as invalid input.
 
-### <unknown>
+### &lt;unknown&gt;
 
 If a command line argument is specified with an unknown name it is treated as invalid input. The value for the argument is ignored for unknowns.
 

@@ -7,3 +7,4 @@ A rule has a unique identifier called a Rule ID. The rule ID is used to identify
 # Rules
 
 * [[10000 - Primary SHA1|Rule-10000]]
+* [[10001 - SHA2 Signed|Rule-10001]]

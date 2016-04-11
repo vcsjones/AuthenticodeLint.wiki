@@ -28,7 +28,7 @@ If zero command line arguments are specified, the behavior is exactly identical 
 
 ### -help
 
-Prints the usage of the command line to standard out. Note that the exit code when specifying `-help` is the value for "invalid input" rather than success. This is to prevent automated tooling packages from interpreting the result as success (0) in the automated tool mistakenly passes zero command line arguments.
+Prints the usage of the command line to standard out. Note that the exit code when specifying `-help` is the value for "invalid input" rather than success. This is to prevent automated tooling from interpreting the result as success (0) if the automated tool mistakenly passes zero command line arguments.
 
 Any other command line arguments specified are ignored if `-help` is specified.
 
@@ -58,7 +58,7 @@ This argument must not be specified with a value. Specifying a value will be tre
 
 ### -in
 
-An argument with a value to the binary to run the authenticode checks on. The value follows the quoting rules as specified above. For example:
+An argument with a value to the binary to run the lint checks on. The value follows the quoting rules as specified above. For example:
 
     -in "C:\path to an\executable.exe"
 

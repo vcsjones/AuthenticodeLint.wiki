@@ -66,7 +66,17 @@ or
 
     -in C:\quotes\not\required\if\no\spaces.exe
 
-If a value is not specified or the value is a path for a file that does not exist, it is treated as invalid input.
+The value may also support a Windows-style wildcard pattern in the file name:
+
+    -in "C:\filestocheck\*.exe"
+
+If the file name is not a wild card pattern, that it is treated as a literal file and it is expected to exist on-disk.
+
+If the file name is a wild card pattern, at least one file must match the pattern or it will be treated as Invalid Input.
+
+The `-in` argument can be specified multiple times.
+
+There is no explicit guarantee which order the files are processed if more than one is specified.
 
 ### &lt;unknown&gt;
 

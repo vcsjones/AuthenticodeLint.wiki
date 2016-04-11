@@ -14,8 +14,4 @@ Authenticode Lint uses exit codes to indicate the final result of running the to
 
 ## 2
 
-2 ("Two") or "Checks Failed" is returned if any non-suppressed checks result in a failure. Which checks failed are reported to stdout unless `-quiet` is specified.
-
-## 3
-
-3 ("Three") or "No Signature" is returned when the file specified completely lacks any authenticode signature. No rules are run in this case.
+2 ("Two") or "Checks Failed" is returned if any non-suppressed checks result in a failure, or if any of the input files are not Authenticode signed. Which checks failed are reported to stdout unless `-quiet` is specified.

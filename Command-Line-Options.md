@@ -4,7 +4,7 @@
 
 The Authenticode Lint tool is a command line utility that uses command line options to define its behavior, inputs, and outputs.
 
-The command line arguments are structured such that an arguments name always begins with a single dash, `-`, followed by its name. A command line argument may have a value. A valid is specified by placing one or more white space marks after the name. An argument may or may not require a value depending on which argument it is.
+The command line arguments are structured such that an arguments name always begins with a single dash, `-`, followed by its name. A command line argument may have a value. A value is specified by placing one or more white space marks after the name. An argument may or may not require a value depending on which argument it is.
 
     -name1 [value1] -name2 [value2]
 

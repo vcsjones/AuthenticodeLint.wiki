@@ -10,3 +10,4 @@ A rule has a unique identifier called a Rule ID. The rule ID is used to identify
 * [[10001 - SHA2 Signed|Rule-10001]]
 * [[10002 - No Weak File Digests|Rule-10002]]
 * [[10003 - Timestamped Rule|Rule-10003]]
+* [[10004 - Publisher Information Rule|Rule-10004]]

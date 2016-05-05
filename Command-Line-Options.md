@@ -80,12 +80,10 @@ There is no explicit guarantee which order the files are processed if more than 
 
 ### -extract
 
-Extracts information from the signed file back to the file system. The value specifies the directory where the information will be extracted. The layout on the file system is:
+Extracts information from the signed file back to the file system. The value specifies the directory where the information will be extracted.
 
-    C:\SpecifiedDirectory
-    |-----> programChecked1.exe
-            |-----> Certificates
-                    |-----> 
+This is useful when combined with the `-verbose` option. Each directory under the specified extraction directory is the name of the file being linted. Under that directory is the hash of the signature as displayed in the verbose output.
+
 ### &lt;unknown&gt;
 
 If a command line argument is specified with an unknown name it is treated as invalid input. The value for the argument is ignored for unknowns.
@@ -97,3 +95,5 @@ If a command line argument is specified with an unknown name it is treated as in
     authlint.exe -in "C:\my path\tool.exe" -suppress 10001 -q
 
     authlint.exe -help
+
+    authlint.exe -in "C:\my path\tool.exe" -verbose -extract "C:\outputPath"

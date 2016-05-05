@@ -78,6 +78,14 @@ The `-in` argument can be specified multiple times.
 
 There is no explicit guarantee which order the files are processed if more than one is specified.
 
+### -extract
+
+Extracts information from the signed file back to the file system. The value specifies the directory where the information will be extracted. The layout on the file system is:
+
+    C:\SpecifiedDirectory
+    |-----> programChecked1.exe
+            |-----> Certificates
+                    |-----> 
 ### &lt;unknown&gt;
 
 If a command line argument is specified with an unknown name it is treated as invalid input. The value for the argument is ignored for unknowns.
